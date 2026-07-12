@@ -13,10 +13,6 @@ export function FAQ() {
       answer: "Ya, paket XL SATU FWA menawarkan koneksi internet unlimited untuk kenyamanan seluruh anggota keluarga."
     },
     {
-      question: "Apakah benar-benar unlimited?",
-      answer: "Ya, 100% unlimited tanpa batas. Tidak ada pengurangan kecepatan dan tidak ada batasan kuota pemakaian."
-    },
-    {
       question: "Berapa lama instalasi?",
       answer: "Proses instalasi biasanya memakan waktu 1-2 jam setelah teknisi tiba di lokasi Anda."
     },
