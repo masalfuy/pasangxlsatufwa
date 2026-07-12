@@ -21,8 +21,8 @@ export function FAQ() {
       answer: "Proses instalasi biasanya memakan waktu 1-2 jam setelah teknisi tiba di lokasi Anda."
     },
     {
-      question: "Apakah bisa dibawa pindah?",
-      answer: "Ya, perangkat FWA bisa dipindahkan ke lokasi lain selama masih dalam jangkauan jaringan 5G XL SATU."
+      question: "Apakah perangkat bisa dipindah ke lokasi lain?",
+      answer: "Tidak. XL SATU FWA adalah layanan internet fixed (tetap) yang terdaftar pada satu alamat instalasi. Perangkat tidak dapat dipindahkan ke lokasi lain."
     },
     {
       question: "Bagaimana cara mendaftar?",

@@ -5,9 +5,9 @@ export function WhyFwa() {
   const reasons = [
     "Tidak perlu tarik kabel.",
     "Instalasi cepat.",
-    "Bisa pindah lokasi.",
-    "Unlimited.",
+    "Unlimited tanpa batas.",
     "Latency rendah.",
+    "Jaringan Ultra 5G XL SATU.",
     "Cocok untuk seluruh keluarga."
   ];
 
