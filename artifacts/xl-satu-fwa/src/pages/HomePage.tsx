@@ -8,6 +8,7 @@ import { Coverage } from "@/components/home/Coverage";
 import { Testimonials } from "@/components/home/Testimonials";
 import { FAQ } from "@/components/home/FAQ";
 import { CTA } from "@/components/home/CTA";
+import { Brochure } from "@/components/home/Brochure";
 import { FloatingWA } from "@/components/home/FloatingWA";
 import { Footer } from "@/components/home/Footer";
 
@@ -24,6 +25,7 @@ export default function HomePage() {
       <Testimonials />
       <FAQ />
       <CTA />
+      <Brochure />
       <Footer />
       <FloatingWA />
     </main>
