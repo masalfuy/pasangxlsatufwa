@@ -1,6 +1,6 @@
-# [Project name]
+# XL Satu FWA - Wifi Rumah
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Landing page promosi XL SATU FWA Smart — internet rumah tanpa kabel menggunakan jaringan Ultra 5G, dengan promo Bayar 3 Bulan Gratis 1 Bulan.
 
 ## Run & Operate
 
@@ -30,7 +30,7 @@ _Populate as you build — non-obvious choices a reader couldn't infer from the 
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+Single-page React landing page for XL Satu FWA home WiFi product. Sections: Navbar, Hero, Pricing (50 & 100 Mbps packages), Features, FeatureHighlight, WhyFwa, Coverage (with dialog), Testimonials, FAQ (accordion), CTA, Footer, FloatingWA button. All CTAs link to WhatsApp (wa.me/62817744425).
 
 ## User preferences
 

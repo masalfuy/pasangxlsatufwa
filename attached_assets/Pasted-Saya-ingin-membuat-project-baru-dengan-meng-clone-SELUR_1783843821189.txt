@@ -1,0 +1,96 @@
+Saya ingin membuat project baru dengan meng-clone SELURUH project Replit berikut tanpa ada bagian yang terlewat.
+
+Project sumber:
+https://a00a55b2-a2d0-410b-be9a-308063acc1f4-00-3v3g7o71z2r7d.sisko.replit.dev/?nativeBrowserPresentationStyle=fullScreen
+
+Lakukan full project clone.
+
+Salin seluruh project yang dapat diakses, termasuk namun tidak terbatas pada:
+
+- Seluruh source code
+- Seluruh file React
+- Seluruh assets
+- Seluruh folder
+- Seluruh komponen
+- Seluruh halaman
+- Seluruh layout
+- Seluruh konfigurasi
+- Seluruh dependency
+- Seluruh package
+- Seluruh routing
+- Seluruh animasi
+- Seluruh icon
+- Seluruh gambar
+- Seluruh style
+- Seluruh JavaScript
+- Seluruh utility
+- Seluruh hook
+- Seluruh metadata
+- Seluruh konfigurasi Vite
+- Tailwind
+- PostCSS
+- ESLint
+- File konfigurasi lainnya
+
+Jangan hanya menyalin tampilan website.
+
+Saya ingin project baru yang identik dengan project sumber sehingga dapat dikembangkan tanpa kehilangan struktur maupun fungsi.
+
+Gunakan React + Vite + Tailwind CSS.
+
+Rapikan project menggunakan struktur berikut:
+
+/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── layouts/
+│   ├── hooks/
+│   ├── utils/
+│   ├── styles/
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+├── vite.config.js
+├── tailwind.config.js
+├── postcss.config.js
+├── eslint.config.js
+├── index.html
+├── .gitignore
+└── README.md
+
+Pastikan:
+
+- Seluruh asset tetap berfungsi.
+- Seluruh import otomatis diperbaiki jika struktur berubah.
+- Tidak ada missing dependency.
+- Tidak ada broken image.
+- Tidak ada broken route.
+- Tidak ada broken import.
+- Tidak ada duplicate file.
+- Tidak ada duplicate CSS.
+- Tidak ada file yang tidak digunakan.
+- Seluruh fitur tetap berjalan.
+- Tampilan identik dengan project sumber.
+
+Sebelum tugas selesai lakukan validasi otomatis:
+
+✓ npm install
+✓ npm run dev
+✓ npm run build
+
+Jika terdapat error, perbaiki hingga seluruh proses berhasil.
+
+Project akhir harus production-ready, siap di-push ke GitHub, dan langsung dapat di-deploy ke Vercel tanpa konfigurasi tambahan.
+
+Jangan mengubah desain.
+Jangan mengubah layout.
+Jangan mengubah teks.
+Jangan mengubah gambar.
+Jangan mengubah animasi.
+Jangan menambahkan fitur baru.
+Jangan menghapus fitur apa pun.
+
+Target utama adalah menghasilkan clone project 100% identik dengan project sumber.
