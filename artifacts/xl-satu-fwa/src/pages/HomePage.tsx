@@ -16,6 +16,7 @@ export default function HomePage() {
   return (
     <main className="min-h-screen bg-[#020617] text-white font-sans selection:bg-[#00F0FF] selection:text-[#020617]">
       <Navbar />
+      <Brochure />
       <Hero />
       <Pricing />
       <Features />
@@ -25,7 +26,6 @@ export default function HomePage() {
       <Testimonials />
       <FAQ />
       <CTA />
-      <Brochure />
       <Footer />
       <FloatingWA />
     </main>
