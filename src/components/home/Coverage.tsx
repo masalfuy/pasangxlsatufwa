@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Map, MessageCircle } from "lucide-react";
 
 export function Coverage() {
-  const waLink = "https://wa.me/62817744425?text=Halo%20Admin%20XL%20SATU,%20tolong%20cek%20coverage%20di%20alamat%20saya%20berikut:%20...";
+  const waLink = "https://wa.me/6283128613838?text=Halo%20Admin%20XL%20SATU,%20tolong%20cek%20coverage%20di%20alamat%20saya%20berikut:%20...";
 
   return (
     <section id="coverage" className="py-24 bg-[#050B14] relative overflow-hidden">
