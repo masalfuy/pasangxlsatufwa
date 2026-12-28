@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { MessageCircle, ArrowRight } from "lucide-react";
 
 export function CTA() {
-  const waLink = "https://wa.me/62817744425?text=Halo%20Admin%20XL%20SATU,%20Saya%20tertarik%20dengan%20Promo%20Terbatas%20Bayar%203%20Bulan%20Gratis%201%20Bulan.";
+  const waLink = "https://wa.me/6283128613838?text=Halo%20Admin%20XL%20SATU,%20Saya%20tertarik%20dengan%20Promo%20Terbatas%20Bayar%203%20Bulan%20Gratis%201%20Bulan.";
 
   return (
     <section id="contact" className="py-24 bg-[#020617] relative overflow-hidden">
