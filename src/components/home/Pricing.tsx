@@ -63,7 +63,7 @@ export function Pricing() {
 
   const handleSelect = (id: string, message: string) => {
     if (selectedPackage === id) {
-      window.open(`https://wa.me/62817744425?text=${message}`, "_blank");
+      window.open(`https://wa.me/6283128613838?text=${message}`, "_blank");
     } else {
       setSelectedPackage(id);
     }
