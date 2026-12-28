@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Check, MessageCircle, ArrowRight } from "lucide-react";
 
 export function Hero() {
-  const waLink = "https://wa.me/62817744425?text=Halo%20Admin%20XL%20SATU,%20Saya%20ingin%20berlangganan%20Paket%20FWA%20Smart%2050%20Mbps.";
+  const waLink = "https://wa.me/6283128613838?text=Halo%20Admin%20XL%20SATU,%20Saya%20ingin%20berlangganan%20Paket%20FWA%20Smart%2050%20Mbps.";
 
   return (
     <section id="home" className="relative min-h-screen flex items-center pt-24 pb-12 overflow-hidden bg-[#020617]">
