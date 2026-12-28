@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { MessageCircle } from "lucide-react";
 
 export function FloatingWA() {
-  const waLink = "https://wa.me/62817744425";
+  const waLink = "https://wa.me/6283128613838";
 
   return (
     <motion.a
