@@ -116,7 +116,7 @@ export function Navbar() {
               <Button
                 onClick={() => {
                   setMobileOpen(false);
-                  window.open("https://wa.me/62817744425", "_blank");
+                  window.open("https://wa.me/6283128613838", "_blank");
                 }}
                 className="mt-3 bg-green-500 hover:bg-green-600 text-white border-none rounded-full px-6 py-5 font-semibold flex items-center justify-center gap-2"
               >
